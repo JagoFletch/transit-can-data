@@ -1,0 +1,3 @@
+id,name,interface,bitrate,description,created_at,network_type,network_key
+1,"Virtual CAN software test",vcan0,,"Isolated virtual CAN network used for software testing",2026-11-28T12:12:16.821Z,virtual,virtual:vcan0
+3,"Ford Transit HS-CAN",can0,500000,"Ford Transit HS-CAN via OBD pins 6 and 14",2026-11-29T13:45:57.496263149Z,physical,physical:hs-can:can0
